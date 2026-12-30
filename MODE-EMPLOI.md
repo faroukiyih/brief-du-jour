@@ -11,3 +11,19 @@ Chaîne : https://www.youtube.com/@lebriefdujourfr (id UCSqPzJEa5xvM0r04OjYBELQ)
 7. `/tmp/brief-venv/bin/python rendu.py AAAA-MM-JJ 3 12 20 30 42` crée apercu.jpg : le regarder. Puis la même commande sans les temps pour la vidéo.
 8. Contrôler : 1080x1920, 35 à 60 s, environ -14 LUFS. Rouvrir les articles juste avant de publier, car les bilans changent.
 9. Titre de 100 caractères maximum finissant par #shorts. Description : 3 infos, sources, crédits photos, « Voix de synthèse. », hashtags.
+
+# Vidéo longue du jour (demandée tous les jours)
+
+- Dossier `AAAA-MM-JJ-sujet/`, 2 à 4 min, 330 à 550 mots, sur l'info la plus forte du Short. Plan : accroche et question ; ce qui s'est passé ; contexte et dates ; réactions et points contestés ; « Et maintenant ? » avec ce qu'on ne sait pas ; date des informations ; appel à l'abonnement.
+- `bash voix.sh DOSSIER +4%`, sous-titres.srt (2 lignes au plus : couper les blocs trop longs), 8 à 15 photos, `config.json` (format en tête de rendu_long.py), aperçu, puis `rendu_long.py DOSSIER`. La miniature est créée en même temps : la regarder.
+- Description : résumé, chapitres à partir de 00:00, sources, crédits, « Voix de synthèse. ».
+
+# Publication (Zapier, application YouTube)
+
+1. Les scripts, textes et config vont sur `main`. Les .mp4 et la miniature vont SEULEMENT sur la branche `videos`, remplacée chaque jour (un seul commit, push forcé sur cette branche uniquement) pour que le dépôt reste léger. Fichiers de moins de 100 Mo.
+2. Lien donné à Zapier : https://raw.githubusercontent.com/faroukiyih/brief-du-jour/<commit de videos>/<fichier>. Vérifier qu'il répond 200 avec la bonne taille.
+3. Vérifier que la connexion Zapier est celle de la chaîne UCSqPzJEa5xvM0r04OjYBELQ (Le Brief du Jour). L'autre connexion est la chaîne sommeil : ne jamais y publier le Brief.
+4. `upload_video` : la longue d'abord (avec `thumbnail`), puis le Short, dont la description commence par « ▶ La vidéo complète : https://youtu.be/<id> ». privacy_status public, category_id 25, made_for_kids false, langues fr.
+5. Pour chacune, PUT https://www.googleapis.com/youtube/v3/videos?part=status avec containsSyntheticMedia true, en gardant privacyStatus public et selfDeclaredMadeForKids false.
+6. En cas d'erreur ou de doute, regarder la chaîne avant de renvoyer : jamais deux envois de la même vidéo.
+7. Économiser les appels Zapier : 4 par jour au plus.
