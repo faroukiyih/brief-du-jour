@@ -1,0 +1,94 @@
+{
+ "date": "MARDI 29 DÉCEMBRE",
+ "portraits": [
+  "waltz"
+ ],
+ "cadrage": {},
+ "swooshs": [
+  7.31,
+  25.01,
+  37.12,
+  47.27
+ ],
+ "scenes": [
+  [
+   0,
+   7.31,
+   "tgv",
+   null,
+   [
+    "450 PASSAGERS",
+    "BLOQUÉS EN TGV"
+   ],
+   "",
+   "Image d'illustration"
+  ],
+  [
+   7.31,
+   16.98,
+   "tgv2",
+   "1",
+   [
+    "EN PANNE",
+    "EN PLEINE NUIT"
+   ],
+   "Plus d'électricité · Plus de toilettes",
+   "Image d'illustration"
+  ],
+  [
+   16.98,
+   25.01,
+   "toulon",
+   "1",
+   [
+    "8 H DE RETARD"
+   ],
+   "Arrivée à Toulon à 6 h · Dédommagés à 150 %",
+   "Photo d'archive"
+  ],
+  [
+   25.01,
+   33.15,
+   "onu",
+   "2",
+   [
+    "CUBA : L'ONU",
+    "SE RÉUNIT"
+   ],
+   "Des pays demandent l'arrêt des attaques",
+   "Photo d'archive"
+  ],
+  [
+   33.15,
+   37.12,
+   "waltz",
+   "2",
+   [
+    "WASHINGTON",
+    "SE DÉFEND"
+   ],
+   "Mike Waltz, ambassadeur à l'ONU",
+   ""
+  ],
+  [
+   37.12,
+   47.27,
+   "cannes",
+   "3",
+   [
+    "ABATTU À CANNES"
+   ],
+   "Joseph Menconi · Tireur présumé interpellé",
+   "Image d'illustration"
+  ],
+  [
+   47.27,
+   99,
+   null,
+   null,
+   [],
+   "",
+   ""
+  ]
+ ]
+}
