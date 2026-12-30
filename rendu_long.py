@@ -87,7 +87,7 @@ if __name__=='__main__':
         for i,t in enumerate(T):p.paste(image(float(t)).resize((640,360)),(640*(i%2),360*(i//2)))
         p.save(ICI/'apercu.jpg');sys.exit()
     mu=ICI/'muette.mp4'
-    p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-c:v','libx264','-preset','veryfast','-crf','21','-maxrate','2000k','-bufsize','4000k,'-pix_fmt','yuv420p',str(mu)],stdin=subprocess.PIPE)
+    p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-c:v','libx264','-preset','veryfast','-crf','21','-maxrate','2000k','-bufsize','4000k','-pix_fmt','yuv420p',str(mu)],stdin=subprocess.PIPE)
     with get_context('fork').Pool(4) as pl:
         for b in pl.imap(oct_,range(int(DUREE*FPS)),chunksize=8):p.stdin.write(b)
     p.stdin.close();assert p.wait()==0
