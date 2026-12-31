@@ -1,0 +1,139 @@
+{
+ "sortie": "tempete-eric-2026-12-31.mp4",
+ "scenes": [
+  [
+   0,
+   "vague2",
+   "TEMPÊTE ERIC",
+   "130 KM/H ATTENDUS SUR LES CÔTES",
+   "Photo d'archive"
+  ],
+  [
+   7.6,
+   "nomad",
+   "TEMPÊTE ERIC",
+   "TRAINS À L'ARRÊT, 6 DÉPARTEMENTS EN ORANGE",
+   "Image d'illustration"
+  ],
+  [
+   18.69,
+   "satellite",
+   "LE TRAJET",
+   "DU SUD DE L'IRLANDE VERS LA FRANCE",
+   "Dépression de juin 2015"
+  ],
+  [
+   29.5,
+   "vague2",
+   "LE TRAJET",
+   "BRETAGNE À L'AUBE, NORMANDIE EN FIN DE MATINÉE",
+   "Photo d'archive"
+  ],
+  [
+   40.49,
+   "vague2",
+   "LE VENT",
+   "90 À 110 KM/H DANS LES TERRES",
+   "Photo d'archive"
+  ],
+  [
+   50.19,
+   "satellite",
+   "VIGILANCE ORANGE VENT",
+   "FINISTÈRE, CÔTES-D'ARMOR, MANCHE",
+   "Dépression de juin 2015"
+  ],
+  [
+   57.41,
+   "vezere2",
+   "VIGILANCE ORANGE PLUIE",
+   "GIRONDE, DORDOGNE, CORRÈZE",
+   "Crue de janvier 2018, Dordogne"
+  ],
+  [
+   67.22,
+   "vezere",
+   "LA PLUIE",
+   "70 À 100 MM D'ICI SAMEDI",
+   "Crue de janvier 2018, Dordogne"
+  ],
+  [
+   73.05,
+   "nomad",
+   "LES TRAINS",
+   "NORMANDIE : AUCUN TRAIN VENDREDI",
+   "Image d'illustration"
+  ],
+  [
+   84.77,
+   "houlgate",
+   "LES TRAINS",
+   "PAYS DE LA LOIRE : AUCUN TRAIN RÉGIONAL",
+   "TER en Normandie, 2017"
+  ],
+  [
+   91.07,
+   "nomad",
+   "LES TRAINS",
+   "BRETAGNE : ARRÊT TOTAL À MIDI",
+   "Image d'illustration"
+  ],
+  [
+   106.12,
+   "houlgate",
+   "LES TRAINS",
+   "ÉVITER LES TRAINS BLOQUÉS EN PLEINE VOIE",
+   "TER en Normandie, 2017"
+  ],
+  [
+   114.21,
+   "satellite",
+   "LES RISQUES",
+   "« À PRENDRE AU SÉRIEUX »",
+   "Dépression de juin 2015"
+  ],
+  [
+   121.39,
+   "klaus",
+   "LES RISQUES",
+   "ATTENTION AUX CHUTES D'ARBRES",
+   "Tempête Klaus, 2009"
+  ],
+  [
+   128.69,
+   "vague2",
+   "NOUVEL AN",
+   "DES BAINS DE MER ANNULÉS",
+   "Photo d'archive"
+  ],
+  [
+   133.62,
+   "satellite",
+   "ET MAINTENANT ?",
+   "CE QU'ON NE SAIT PAS ENCORE",
+   "Dépression de juin 2015"
+  ],
+  [
+   147.46,
+   "nomad",
+   "LES BONS RÉFLEXES",
+   "VÉRIFIER SON TRAIN ET LA VIGILANCE",
+   "Image d'illustration"
+  ],
+  [
+   159.65,
+   null,
+   "",
+   "",
+   ""
+  ]
+ ],
+ "miniature": {
+  "images": [
+   "vague2",
+   "nomad"
+  ],
+  "titre": "TEMPÊTE ERIC",
+  "badge": "Trains à l'arrêt, 6 départements en orange"
+ }
+}

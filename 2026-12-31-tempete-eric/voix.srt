@@ -1,0 +1,132 @@
+1
+00:00:00,100 --> 00:00:02,611
+Une tempête pour commencer l'année.
+
+2
+00:00:02,561 --> 00:00:13,305
+Demain, premier janvier, Eric va traverser la France : des rafales jusqu'à cent trente kilomètres heure, des trains à l'arrêt dans plusieurs régions, et six départements en vigilance orange.
+
+3
+00:00:13,305 --> 00:00:17,079
+Qui est concerné, à quelle heure, et que faut-il éviter ?
+
+4
+00:00:17,079 --> 00:00:18,689
+On fait le point.
+
+5
+00:00:18,689 --> 00:00:20,794
+D'abord, le trajet.
+
+6
+00:00:20,794 --> 00:00:29,495
+Selon Predict Services, la filiale de Météo-France spécialisée dans les risques, la tempête va se creuser au sud de l'Irlande en fin de nuit du réveillon.
+
+7
+00:00:29,495 --> 00:00:32,740
+La pointe bretonne sera touchée au petit matin.
+
+8
+00:00:32,740 --> 00:00:40,492
+En fin de matinée, Eric doit entrer par la Normandie, passer par le bassin parisien, puis s'évacuer par l'est en fin de journée.
+
+9
+00:00:40,492 --> 00:00:50,192
+Côté vent, Météo-France attend des pointes de quatre-vingt-dix à cent dix kilomètres heure dans les terres, et jusqu'à cent trente sur les côtes bretonnes et normandes, avec de fortes vagues.
+
+10
+00:00:50,192 --> 00:00:57,415
+La vigilance orange pour le vent commence à six heures dans trois départements : le Finistère, les Côtes-d'Armor et la Manche.
+
+11
+00:00:57,415 --> 00:01:00,841
+Dans le Sud-Ouest, le danger, c'est la pluie.
+
+12
+00:01:00,841 --> 00:01:07,223
+À partir de midi, la Gironde, la Dordogne et la Corrèze passent en vigilance orange pluie-inondation.
+
+13
+00:01:07,223 --> 00:01:13,053
+Météo-France y prévoit soixante-dix à cent millimètres d'eau d'ici samedi, et localement davantage.
+
+14
+00:01:13,053 --> 00:01:17,920
+Pour les trains, la SNCF a choisi de couper une partie du trafic à l'avance.
+
+15
+00:01:17,920 --> 00:01:24,771
+En Normandie, aucun train ne circulera vendredi, et la reprise est estimée à samedi, en milieu d'après-midi.
+
+16
+00:01:24,771 --> 00:01:31,069
+Dans les Pays de la Loire, pas de train régional vendredi, avec une reprise progressive samedi matin.
+
+17
+00:01:31,069 --> 00:01:34,747
+En Bretagne, les départs prévus avant huit heures sont maintenus.
+
+18
+00:01:34,747 --> 00:01:40,180
+Ensuite, les lignes ferment une à une, jusqu'à l'arrêt total à midi, TGV compris.
+
+19
+00:01:40,180 --> 00:01:46,118
+Des perturbations sont aussi annoncées dans les Hauts-de-France, en Bourgogne-Franche-Comté et en Nouvelle-Aquitaine.
+
+20
+00:01:46,118 --> 00:01:48,617
+Pourquoi ne pas attendre la tempête ?
+
+21
+00:01:48,617 --> 00:01:54,206
+Pour protéger les voyageurs et le personnel, et pour éviter que des trains restent bloqués en pleine voie.
+
+22
+00:01:54,206 --> 00:01:56,538
+Est-ce une tempête exceptionnelle ?
+
+23
+00:01:56,538 --> 00:02:01,394
+Le président de Predict Services précise que les vitesses de vent ne sont pas extrêmes.
+
+24
+00:02:01,394 --> 00:02:08,689
+Mais il appelle à la prendre au sérieux : des arbres peuvent tomber sur les routes, le lendemain d'un réveillon où beaucoup de gens se déplacent.
+
+25
+00:02:08,689 --> 00:02:13,618
+De nombreux bains du Nouvel An ont d'ailleurs été annulés, de la Bretagne au Pays basque.
+
+26
+00:02:13,618 --> 00:02:15,012
+Et maintenant ?
+
+27
+00:02:15,012 --> 00:02:17,716
+Le temps doit se calmer pendant le week-end.
+
+28
+00:02:17,716 --> 00:02:24,699
+Ce qu'on ne sait pas encore, c'est l'ampleur des dégâts, ni l'heure exacte du retour des trains : cela dépendra de l'état des voies.
+
+29
+00:02:24,699 --> 00:02:27,463
+Les vigilances peuvent aussi changer.
+
+30
+00:02:27,463 --> 00:02:33,197
+Alors, avant de partir, vérifie ton train et la carte de vigilance de Météo-France.
+
+31
+00:02:33,197 --> 00:02:35,637
+Et reste loin du bord de mer.
+
+32
+00:02:35,637 --> 00:02:39,651
+Ces informations datent du jeudi 31 décembre, au matin.
+
+33
+00:02:39,651 --> 00:02:43,665
+Abonne-toi au Brief du Jour : on fera le bilan de la tempête.
+

@@ -1,0 +1,98 @@
+{
+ "date": "JEUDI 31 DÉCEMBRE",
+ "portraits": [
+  "canel"
+ ],
+ "cadrage": {
+  "police2": 0.36
+ },
+ "swooshs": [
+  7.59,
+  21.76,
+  32.72,
+  40.45
+ ],
+ "scenes": [
+  [
+   0,
+   7.59,
+   "nomad",
+   null,
+   [
+    "AUCUN TRAIN",
+    "EN NORMANDIE"
+   ],
+   "Vendredi 1er janvier",
+   "Image d'illustration"
+  ],
+  [
+   7.59,
+   14.55,
+   "vague2",
+   "1",
+   [
+    "TEMPÊTE ERIC",
+    "130 KM/H"
+   ],
+   "Côtes bretonnes et normandes",
+   "Photo d'archive"
+  ],
+  [
+   14.55,
+   21.76,
+   "satellite",
+   "1",
+   [
+    "6 DÉPARTEMENTS",
+    "EN ORANGE"
+   ],
+   "Vent en Bretagne et Manche · Pluie au Sud-Ouest",
+   "Dépression de juin 2015"
+  ],
+  [
+   21.76,
+   29.26,
+   "ambassade",
+   "2",
+   [
+    "CUBA : L'ALERTE",
+    "AMÉRICAINE"
+   ],
+   "Ambassade des États-Unis à La Havane",
+   "Photo d'archive"
+  ],
+  [
+   29.26,
+   32.72,
+   "canel",
+   "2",
+   [
+    "LA HAVANE : PAS",
+    "DE NÉGOCIATION"
+   ],
+   "Photo : le président Miguel Díaz-Canel",
+   "Photo d'archive"
+  ],
+  [
+   32.72,
+   40.45,
+   "police2",
+   "3",
+   [
+    "93 000 POLICIERS",
+    "ET GENDARMES"
+   ],
+   "Réveillon du Nouvel An · 90 000 l'an dernier",
+   "Photo d'archive"
+  ],
+  [
+   40.45,
+   99,
+   null,
+   null,
+   [],
+   "",
+   ""
+  ]
+ ]
+}
