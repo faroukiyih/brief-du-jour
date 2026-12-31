@@ -1,0 +1,1 @@
+for a in "1920 1080 64 nuit" "1080 1920 56 nuit" "1920 1080 40 eclair" "1080 1920 40 eclair"; do set -- $a; ven/bin/python cabane.py $1 $2 $3 $PWD/$4-$1.png $4 2>&1 | grep -E 'Error|Saved|^Time'; done
