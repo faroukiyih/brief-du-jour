@@ -25,6 +25,7 @@ Chaîne : https://www.youtube.com/@lebriefdujourfr (id UCSqPzJEa5xvM0r04OjYBELQ)
 2. Lien donné à Zapier : https://raw.githubusercontent.com/faroukiyih/brief-du-jour/<commit de videos>/<fichier>. Vérifier qu'il répond 200 avec la bonne taille.
 3. Vérifier que la connexion Zapier est celle de la chaîne UCSqPzJEa5xvM0r04OjYBELQ (Le Brief du Jour). L'autre connexion est la chaîne sommeil : ne jamais y publier le Brief.
 4. `upload_video` : la longue d'abord (avec `thumbnail`), puis le Short, dont la description commence par « ▶ La vidéo complète : https://youtu.be/<id> ». privacy_status public, category_id 25, made_for_kids false, langues fr.
+   Le Short part aussi avec `thumbnail` : sa première image (titre visible), en couverture.jpg 1080x1920.
 5. Pour chacune, PUT https://www.googleapis.com/youtube/v3/videos?part=status avec containsSyntheticMedia true, en gardant privacyStatus public et selfDeclaredMadeForKids false.
 6. En cas d'erreur ou de doute, regarder la chaîne avant de renvoyer : jamais deux envois de la même vidéo.
 7. Économiser les appels Zapier : 4 par jour au plus.
