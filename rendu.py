@@ -60,8 +60,11 @@ def image(t):
         z=1+.06*min(1,k/(b-a));cw,ch=BW/z,BH/z;x,y=(BW-cw)/2,(BH-ch)/2
         fr=IM[nom].resize((W,H),Image.BILINEAR,box=(x,y,x+cw,y+ch));fr=Image.composite(FOND,fr,OMB)
     else:fr=Image.new('RGB',(W,H),NAVY)
-    d=ImageDraw.Draw(fr,'RGBA');d.rectangle((0,120,W,212),fill=NAVY+(235,));d.rectangle((0,212,W,220),fill=RED)
+    d=ImageDraw.Draw(fr,'RGBA');d.rectangle((0,120,W,236 if CFG.get('une') else 212),fill=NAVY+(235,))
+    if not CFG.get('une'):d.rectangle((0,212,W,220),fill=RED)
     fr.paste(L1,(60,98),L1);d.text((228,168),'LE BRIEF DU JOUR',font=F(TI,66),fill=WHITE,anchor='lm');d.text((W-50,168),DATE,font=F(SB,32),fill=GREY,anchor='rm')
+    if CFG.get('une'): # titre principal, visible sur toutes les images
+        u='À LA UNE : '+CFG['une'];d.rectangle((0,236,W,338),fill=RED);d.text((W/2,290),u,font=ajuste(d,u,TI,84,1000),fill=WHITE,anchor='mm');fr.paste(L1,(60,98),L1)
     if not nom:
         d.text((W/2,730),'ABONNE-TOI',font=F(TI,220),fill=WHITE,anchor='mm');d.text((W/2,900),'pour ton prochain brief',font=F(SB,68),fill=GREY,anchor='mm');fr.paste(L2,((W-320)//2,1020),L2);return fr
     dec=225 if nom in PORT else 0;y=870+dec
