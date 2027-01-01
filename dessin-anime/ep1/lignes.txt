@@ -1,0 +1,14 @@
+n1|nino|Deux heures du matin. Ma mission : le dernier yaourt.
+n2|nino|Le parquet... Ce traître.
+n3|nino|Il est là. Le dernier. À la vanille.
+m1|maman|Nino ?
+n4|nino|Maman ! Je... je vérifiais la date !
+m2|maman|À deux heures du matin ?
+n5|nino|C'est un yaourt très sensible.
+m3|maman|Pose. Ce. Yaourt.
+m4|maman|Ça fait trois jours que je l'attends, celui-là.
+n6|nino|Mais... il est vide !
+m5|maman|Il y a un mot. « Merci, il était très bon. Papa. »
+x1|nino|Papa !
+x2|maman|Gérard !
+p1|papa|C'était pas moi.
