@@ -75,7 +75,7 @@ def image(t):
     if c and len(c[-1][2])>5:
         f=F(SB,50);yy=1400 if y<1370 else y+30
         for l in coupe(c[-1][2],f,d,900)[:3]:d.text((W/2,yy),l,font=f,fill=(255,235,120),anchor='mm',stroke_width=3,stroke_fill=(8,12,28));yy+=62
-    c=(mention+' · ' if mention else '')+'Photo : '+CRED[nom];d.text((40,H-320),c,font=ajuste(d,c,ME,26,840),fill=(210,210,210))
+    c=(mention+' · ' if mention else '')+('' if CRED[nom].startswith('Illustration') else 'Photo : ')+CRED[nom];d.text((40,H-320),c,font=ajuste(d,c,ME,26,840),fill=(210,210,210))
     return fr
 def oct_(i):return image(i/FPS).tobytes()
 if __name__=='__main__':

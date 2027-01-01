@@ -66,7 +66,7 @@ def image(t):
     if c:
         f=F(SB,46);L=coupe(c[-1][2],f,d,1500)[:2];y=H-58-58*(len(L)-1)
         for l in L:d.text((W/2,y),l,font=f,fill=(255,235,120),anchor='mm',stroke_width=3,stroke_fill=(8,12,28));y+=58
-    c=(mention+' · ' if mention else '')+'Photo : '+CRED[nom];f=F(ME,22);w=d.textlength(c,font=f)
+    c=(mention+' · ' if mention else '')+('' if CRED[nom].startswith('Illustration') else 'Photo : ')+CRED[nom];f=F(ME,22);w=d.textlength(c,font=f)
     d.rectangle((W-42-w,34,W-18,72),fill=(8,12,28,150));d.text((W-30,53),c,font=f,fill=(215,215,215),anchor='rm')
     return fr
 def miniature():

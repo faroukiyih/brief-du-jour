@@ -6,7 +6,7 @@
    "fete",
    "1ER JANVIER 2027",
    "CE QUI CHANGE DÈS AUJOURD'HUI",
-   "Paris, 14 juillet 2013"
+   ""
   ],
   [
    7.76,
@@ -20,14 +20,14 @@
    "gaz",
    "LE GAZ",
    "+3,9 % SUR LE PRIX REPÈRE",
-   "Image d'illustration"
+   ""
   ],
   [
    27.49,
    "gaz",
    "LE GAZ",
    "CONTRAT À PRIX FIXE : RIEN NE CHANGE",
-   "Image d'illustration"
+   ""
   ],
   [
    30.88,
@@ -41,28 +41,28 @@
    "cigarette",
    "LES CIGARETTES",
    "JUSQU'À +1,40 € SUR CERTAINS PAQUETS",
-   "Image d'illustration"
+   ""
   ],
   [
    50.3,
    "voitures",
    "LE MALUS AUTO",
    "DE 50 € À 90 000 €, DÈS 103 G DE CO2",
-   "Image d'illustration"
+   ""
   ],
   [
    61.33,
    "retraites",
    "LES RETRAITES",
    "PENSIONS DE BASE : +1,8 %",
-   "Image d'illustration"
+   ""
   ],
   [
    75.44,
    "impots",
    "L'IMPÔT",
    "BARÈME RELEVÉ DE 2,2 %",
-   "Photo d'archive"
+   ""
   ],
   [
    88.33,
@@ -76,7 +76,7 @@
    "hlm",
    "LES LOYERS",
    "IMPAYÉ DÈS 450 € OU 3 MOIS",
-   "Image d'illustration"
+   ""
   ],
   [
    111.38,
@@ -90,21 +90,21 @@
    "impots",
    "ACCIDENT DU TRAVAIL",
    "INDEMNITÉS 100 % IMPOSABLES",
-   "Photo d'archive"
+   ""
   ],
   [
    133.56,
    "conseil",
    "CE QUI NE CHANGE PAS",
    "LA TAXE LAPIN EST CENSURÉE",
-   "Photo d'archive"
+   ""
   ],
   [
    146.78,
    "fete",
    "ET POUR TOI ?",
    "DIS-LE EN COMMENTAIRE",
-   "Paris, 14 juillet 2013"
+   ""
   ],
   [
    156.25,
@@ -117,9 +117,9 @@
  "miniature": {
   "images": [
    "euros",
-   "gaz"
+   "gaz-mini"
   ],
-  "titre": "CE QUI CHANGE",
-  "badge": "Gaz, timbre, retraites, impôts : 1er janvier 2027"
+  "titre": "CE QUI CHANGE EN 2027",
+  "badge": "Gaz, timbre, retraites, impôts"
  }
 }
