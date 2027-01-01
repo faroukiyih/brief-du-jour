@@ -1,0 +1,16 @@
+premier janvier=1er janvier
+trois virgule neuf pour cent=3,9 %
+douze euros=12 €
+un euro cinquante-deux=1,52 €
+un euro soixante-sept=1,67 €
+quatre virgule un pour cent=4,1 %
+un euro quarante=1,40 €
+treize euros cinquante=13,50 €
+quatorze euros=14 €
+cent trois grammes=103 g
+quatre-vingt-dix mille euros=90 000 €
+un virgule huit pour cent=1,8 %
+deux virgule deux pour cent=2,2 %
+onze mille huit cent cinquante-cinq euros=11 855 €
+quatre cent cinquante euros=450 €
+trois mois=3 mois

@@ -1,0 +1,7 @@
+premier janvier=1er janvier
+trois virgule neuf pour cent=3,9 %
+un euro soixante-sept=1,67 €
+quinze centimes=15 centimes
+un euro quarante=1,40 €
+de un virgule huit pour cent=de 1,8 %
+deux virgule deux pour cent=2,2 %

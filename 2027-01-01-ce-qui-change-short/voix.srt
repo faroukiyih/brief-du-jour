@@ -1,0 +1,68 @@
+1
+00:00:00,100 --> 00:00:01,490
+Bonne année !
+
+2
+00:00:01,440 --> 00:00:04,174
+Et dès aujourd'hui, ton budget change.
+
+3
+00:00:04,174 --> 00:00:07,806
+Voici ce qui change au premier janvier 2027.
+
+4
+00:00:07,806 --> 00:00:08,798
+Un.
+
+5
+00:00:08,798 --> 00:00:13,820
+Le gaz augmente de trois virgule neuf pour cent, sauf si ton contrat est à prix fixe.
+
+6
+00:00:13,820 --> 00:00:14,930
+Deux.
+
+7
+00:00:14,930 --> 00:00:17,877
+Le timbre vert passe à un euro soixante-sept.
+
+8
+00:00:17,877 --> 00:00:20,117
+C'est quinze centimes de plus.
+
+9
+00:00:20,117 --> 00:00:21,308
+Trois.
+
+10
+00:00:21,308 --> 00:00:24,988
+Certains paquets de cigarettes prennent jusqu'à un euro quarante.
+
+11
+00:00:24,988 --> 00:00:26,261
+Quatre.
+
+12
+00:00:26,261 --> 00:00:30,801
+Bonne nouvelle : les retraites de base augmentent de un virgule huit pour cent.
+
+13
+00:00:30,801 --> 00:00:32,217
+Cinq.
+
+14
+00:00:32,217 --> 00:00:36,886
+Le barème de l'impôt monte de deux virgule deux pour cent, pour suivre l'inflation.
+
+15
+00:00:36,886 --> 00:00:39,811
+Et la taxe sur les rendez-vous médicaux manqués ?
+
+16
+00:00:39,811 --> 00:00:41,145
+Annulée.
+
+17
+00:00:41,145 --> 00:00:43,396
+Abonne-toi, et bonne année !
+

@@ -1,0 +1,109 @@
+{
+ "date": "VENDREDI 1ER JANVIER",
+ "portraits": [],
+ "cadrage": {},
+ "swooshs": [
+  7.81,
+  13.82,
+  20.12,
+  24.99,
+  30.8,
+  36.89,
+  41.15
+ ],
+ "scenes": [
+  [
+   0,
+   7.81,
+   "fete",
+   null,
+   [
+    "CE QUI CHANGE",
+    "EN 2027"
+   ],
+   "Au 1er janvier",
+   "Paris, 14 juillet 2013"
+  ],
+  [
+   7.81,
+   13.82,
+   "gaz",
+   "1",
+   [
+    "GAZ",
+    "+3,9 %"
+   ],
+   "Sauf contrats à prix fixe",
+   "Image d'illustration"
+  ],
+  [
+   13.82,
+   20.12,
+   "poste",
+   "2",
+   [
+    "TIMBRE VERT",
+    "1,67 €"
+   ],
+   "1,52 € jusqu'ici · +15 centimes",
+   "Photo d'archive"
+  ],
+  [
+   20.12,
+   24.99,
+   "cigarette",
+   "3",
+   [
+    "CIGARETTES",
+    "JUSQU'À +1,40 €"
+   ],
+   "Certains paquets seulement",
+   "Image d'illustration"
+  ],
+  [
+   24.99,
+   30.8,
+   "retraites",
+   "4",
+   [
+    "RETRAITES",
+    "DE BASE +1,8 %"
+   ],
+   "Premier versement le 9 février",
+   "Image d'illustration"
+  ],
+  [
+   30.8,
+   36.89,
+   "impots",
+   "5",
+   [
+    "IMPÔT : BARÈME",
+    "+2,2 %"
+   ],
+   "0 % jusqu'à 11 855 € par part",
+   "Photo d'archive"
+  ],
+  [
+   36.89,
+   41.15,
+   "conseil",
+   null,
+   [
+    "TAXE LAPIN",
+    "ANNULÉE"
+   ],
+   "Censurée par le Conseil constitutionnel",
+   "Photo d'archive"
+  ],
+  [
+   41.15,
+   99,
+   null,
+   null,
+   [],
+   "",
+   ""
+  ]
+ ]
+}

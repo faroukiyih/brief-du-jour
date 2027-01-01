@@ -1,0 +1,207 @@
+1
+00:00:00,100 --> 00:00:02,466
+Bonne année 2027 !
+
+2
+00:00:02,416 --> 00:00:04,725
+Et comme chaque 1er janvier, des prix,
+
+3
+00:00:04,725 --> 00:00:07,764
+des impôts et des règles changent dès aujourd'hui.
+
+4
+00:00:07,764 --> 00:00:10,865
+Gaz, timbres, cigarettes, retraites, loyers :
+
+5
+00:00:10,865 --> 00:00:14,723
+voici ce qui change pour toi, le bon comme le moins bon.
+
+6
+00:00:14,723 --> 00:00:17,104
+On commence par ce qui augmente.
+
+7
+00:00:17,104 --> 00:00:19,266
+Le gaz, d'abord.
+
+8
+00:00:19,266 --> 00:00:22,463
+Le prix repère monte de 3,9 %.
+
+9
+00:00:22,463 --> 00:00:24,364
+Si ton contrat suit ce prix,
+
+10
+00:00:24,364 --> 00:00:27,487
+ta facture augmente d'environ 12 € en moyenne.
+
+11
+00:00:27,487 --> 00:00:30,877
+Si ton contrat est à prix fixe, rien ne change.
+
+12
+00:00:30,877 --> 00:00:33,401
+Le courrier aussi coûte plus cher.
+
+13
+00:00:33,401 --> 00:00:37,536
+Le timbre vert passe de 1,52 € à 1,67 €.
+
+14
+00:00:37,536 --> 00:00:41,274
+Et les colis augmentent de 4,1 % en moyenne.
+
+15
+00:00:41,274 --> 00:00:45,288
+Pour les fumeurs, certains paquets prennent jusqu'à 1,40 €.
+
+16
+00:00:45,288 --> 00:00:50,301
+Un paquet de Marlboro rouge passe par exemple de 13,50 € à 14 €.
+
+17
+00:00:50,301 --> 00:00:54,640
+Et si tu achètes une voiture neuve, le malus écologique se durcit.
+
+18
+00:00:54,640 --> 00:00:57,400
+Il démarre à 103 g de CO2 par kilomètre,
+
+19
+00:00:57,400 --> 00:01:01,334
+et peut monter jusqu'à 90 000 € pour les plus polluantes.
+
+20
+00:01:01,334 --> 00:01:03,305
+Passons à ce qui aide.
+
+21
+00:01:03,305 --> 00:01:06,887
+Les retraites de base augmentent de 1,8 %.
+
+22
+00:01:06,887 --> 00:01:10,841
+Le premier versement revalorisé arrive le 9 février.
+
+23
+00:01:10,841 --> 00:01:13,603
+Attention, ça ne concerne pas automatiquement
+
+24
+00:01:13,603 --> 00:01:15,444
+les retraites complémentaires.
+
+25
+00:01:15,444 --> 00:01:17,992
+L'impôt sur le revenu, maintenant.
+
+26
+00:01:17,992 --> 00:01:22,259
+Le barème monte de 2,2 %, pour suivre l'inflation.
+
+27
+00:01:22,259 --> 00:01:25,544
+La première tranche, celle où on ne paie rien,
+
+28
+00:01:25,544 --> 00:01:28,329
+va désormais jusqu'à 11 855 € par part.
+
+29
+00:01:28,329 --> 00:01:31,675
+Et les premiers chèques énergie, pour les foyers modestes,
+
+30
+00:01:31,675 --> 00:01:33,521
+partent à compter du 14 janvier.
+
+31
+00:01:33,521 --> 00:01:38,089
+Si tu y as droit et que tu es bien identifié, il arrive automatiquement.
+
+32
+00:01:38,089 --> 00:01:41,706
+Côté logement, une règle importante pour les locataires.
+
+33
+00:01:41,706 --> 00:01:45,199
+Un impayé est désormais reconnu dès 450 € de dette,
+
+34
+00:01:45,199 --> 00:01:47,391
+ou 3 mois de défaut de paiement.
+
+35
+00:01:47,391 --> 00:01:51,382
+En échange, les aides au logement ne sont plus coupées automatiquement.
+
+36
+00:01:51,382 --> 00:01:53,222
+Dans les constructions neuves,
+
+37
+00:01:53,222 --> 00:01:56,105
+le thermostat programmable devient obligatoire.
+
+38
+00:01:56,105 --> 00:01:59,843
+Pour les logements existants, c'est repoussé à 2030.
+
+39
+00:01:59,843 --> 00:02:02,848
+Un point moins connu : les indemnités versées après un
+
+40
+00:02:02,848 --> 00:02:05,853
+accident du travail deviennent entièrement imposables.
+
+41
+00:02:05,853 --> 00:02:08,605
+Jusqu'ici, c'était la moitié.
+
+42
+00:02:08,605 --> 00:02:10,966
+Et celles des affections de longue durée,
+
+43
+00:02:10,966 --> 00:02:13,558
+qui ne l'étaient pas, le deviennent à moitié.
+
+44
+00:02:13,558 --> 00:02:16,177
+Enfin, il y a ce qui ne change pas.
+
+45
+00:02:16,177 --> 00:02:18,875
+La taxe sur les rendez-vous médicaux manqués,
+
+46
+00:02:18,875 --> 00:02:21,394
+surnommée taxe lapin, ne s'appliquera pas.
+
+47
+00:02:21,394 --> 00:02:24,684
+Le Conseil constitutionnel l'a censurée le 30 décembre,
+
+48
+00:02:24,684 --> 00:02:26,778
+parce qu'elle était trop imprécise.
+
+49
+00:02:26,778 --> 00:02:28,811
+Voilà pour l'essentiel.
+
+50
+00:02:28,811 --> 00:02:32,200
+Dis-nous en commentaire ce qui va le plus changer pour toi.
+
+51
+00:02:32,200 --> 00:02:36,250
+Ces informations sont à jour au 1er janvier 2027.
+
+52
+00:02:36,250 --> 00:02:39,387
+Abonne-toi au Brief du Jour, et très bonne année !
