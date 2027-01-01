@@ -1,0 +1,118 @@
+{
+ "sortie": "cyberattaques-2027-01-01.mp4",
+ "scenes": [
+  [
+   0,
+   "ferme",
+   "CYBERATTAQUES",
+   "DES SITES DE L'ÉTAT FERMÉS",
+   ""
+  ],
+  [
+   9.4,
+   "cadenas",
+   "CYBERATTAQUES",
+   "TES DONNÉES SONT-ELLES CONCERNÉES ?",
+   ""
+  ],
+  [
+   16.0,
+   "bercy",
+   "CE QUI EST FERMÉ",
+   "IMPÔTS : JUSQU'AU 4 JANVIER",
+   "Photo d'archive"
+  ],
+  [
+   28.58,
+   "ferme",
+   "CE QUI EST FERMÉ",
+   "MINISTÈRE DE L'INTÉRIEUR : 3 JOURS",
+   ""
+  ],
+  [
+   34.07,
+   "permis",
+   "CE QUI EST FERMÉ",
+   "PERMIS, CARTE D'IDENTITÉ, AMENDES",
+   ""
+  ],
+  [
+   43.68,
+   "hemicycle",
+   "LES ATTAQUES",
+   "ASSEMBLÉE, CADASTRE, PERMIS, PARCOURSUP",
+   "Photo d'archive"
+  ],
+  [
+   53.44,
+   "enquete",
+   "L'ENQUÊTE",
+   "UN MÊME ACTEUR SOUPÇONNÉ",
+   ""
+  ],
+  [
+   64.96,
+   "permis",
+   "TES DONNÉES",
+   "PERMIS : DES DONNÉES ONT PU ÊTRE VOLÉES",
+   ""
+  ],
+  [
+   75.49,
+   "cadenas",
+   "TES DONNÉES",
+   "CE QUE LE PIRATE AFFIRME",
+   ""
+  ],
+  [
+   88.08,
+   "etudiants",
+   "PARCOURSUP",
+   "LES VŒUX COMMENCENT LE 18 JANVIER",
+   ""
+  ],
+  [
+   105.36,
+   "lecornu",
+   "LE GOUVERNEMENT",
+   "UNE VAGUE « SANS PRÉCÉDENT »",
+   "Avril 2025"
+  ],
+  [
+   120.42,
+   "vote",
+   "LE GOUVERNEMENT",
+   "LE VOTE ÉLECTRONIQUE RÉÉVALUÉ",
+   ""
+  ],
+  [
+   128.74,
+   "sms",
+   "LES BONS RÉFLEXES",
+   "NE CLIQUE PAS SUR LE LIEN",
+   ""
+  ],
+  [
+   146.62,
+   "enquete",
+   "ET MAINTENANT ?",
+   "CE QU'ON NE SAIT PAS ENCORE",
+   ""
+  ],
+  [
+   156.72,
+   null,
+   "",
+   "",
+   ""
+  ]
+ ],
+ "miniature": {
+  "images": [
+   "ferme-mini",
+   "cadenas-mini"
+  ],
+  "titre": "SITES FERMÉS",
+  "badge": "Impôts, permis, amendes : ce qu'il faut savoir"
+ }
+}

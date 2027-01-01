@@ -1,0 +1,5 @@
+premier janvier=1er janvier
+trois jours=3 jours
+près de cinq millions=près de 5 millions
+plus de cinq millions=plus de 5 millions
+un million et demi d'électeurs=1,5 million d'électeurs

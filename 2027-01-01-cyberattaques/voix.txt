@@ -1,0 +1,13 @@
+Impôts, permis de conduire, amendes : en ce premier janvier, plusieurs sites de l'État sont fermés. La cause, c'est une vague de cyberattaques. Qu'est-ce qui est fermé, tes données sont-elles concernées, et quand est-ce que ça rouvre ? On fait le point.
+D'abord, ce qui est fermé. Le site des impôts est coupé depuis jeudi, avec tous ses services en ligne, jusqu'au lundi 4 janvier. C'est une mesure de précaution, précise l'administration.
+Le ministère de l'Intérieur ferme lui aussi tous ses sites ouverts au public, pour trois jours. Ça concerne le permis de conduire, la carte d'identité, le passeport et l'immatriculation des véhicules. Le site pour payer ses amendes est aussi concerné.
+Comment en est-on arrivé là ? Ces derniers jours, l'Assemblée nationale, le cadastre, le site des permis et le site d'information de Parcoursup ont été attaqués.
+Jeudi, le parquet de Paris a dit soupçonner un même acteur malveillant derrière ces quatre attaques. Elles sont réunies dans une seule enquête, confiée à la police spécialisée dans la cybercriminalité.
+Maintenant, la question importante : tes données. Pour le site des permis et des titres d'identité, le ministère de l'Intérieur confirme que des données personnelles ont pu être dérobées.
+Un pirate affirme avoir récupéré près de cinq millions de demandes de permis, et l'état civil de plus de cinq millions de personnes. Attention : ce sont ses affirmations. Les vérifications sont en cours.
+Pour Parcoursup, le ministère de l'Enseignement supérieur est plus rassurant. Selon lui, le site touché ne contient aucune donnée de candidat. En revanche, des noms et adresses mail du personnel ont été volés. Le calendrier ne change pas : les vœux commencent bien le 18 janvier.
+Que répond le gouvernement ? Le Premier ministre, Sébastien Lecornu, parle d'une vague sans précédent, et met en cause les outils d'intelligence artificielle, qui facilitent ces attaques. Il présidera une cellule de crise lundi, en fin de matinée.
+Il demande aussi de réévaluer la sécurité du vote électronique avant la présidentielle. Ce vote concerne un million et demi d'électeurs.
+En attendant, quelques réflexes simples. Méfie-toi des messages qui parlent d'impôts, d'amende ou de permis, surtout s'ils demandent de payer vite. Ne clique pas sur le lien : tape toi-même l'adresse du site officiel. Et ne donne jamais ton code de carte bancaire par message ou par téléphone.
+Ce qu'on ne sait pas encore : combien de personnes sont vraiment touchées, et si tous les sites rouvriront à la date prévue.
+Ces informations sont à jour au premier janvier au matin. Abonne-toi au Brief du Jour : on suivra la réouverture des sites.

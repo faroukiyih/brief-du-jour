@@ -1,0 +1,140 @@
+1
+00:00:00,100 --> 00:00:06,396
+Impôts, permis de conduire, amendes : en ce premier janvier, plusieurs sites de l'État sont fermés.
+
+2
+00:00:06,346 --> 00:00:09,447
+La cause, c'est une vague de cyberattaques.
+
+3
+00:00:09,447 --> 00:00:14,435
+Qu'est-ce qui est fermé, tes données sont-elles concernées, et quand est-ce que ça rouvre ?
+
+4
+00:00:14,435 --> 00:00:16,045
+On fait le point.
+
+5
+00:00:16,045 --> 00:00:18,498
+D'abord, ce qui est fermé.
+
+6
+00:00:18,498 --> 00:00:24,819
+Le site des impôts est coupé depuis jeudi, avec tous ses services en ligne, jusqu'au lundi 4 janvier.
+
+7
+00:00:24,819 --> 00:00:28,581
+C'est une mesure de précaution, précise l'administration.
+
+8
+00:00:28,581 --> 00:00:34,074
+Le ministère de l'Intérieur ferme lui aussi tous ses sites ouverts au public, pour trois jours.
+
+9
+00:00:34,074 --> 00:00:40,432
+Ça concerne le permis de conduire, la carte d'identité, le passeport et l'immatriculation des véhicules.
+
+10
+00:00:40,432 --> 00:00:43,677
+Le site pour payer ses amendes est aussi concerné.
+
+11
+00:00:43,677 --> 00:00:45,829
+Comment en est-on arrivé là ?
+
+12
+00:00:45,829 --> 00:00:53,437
+Ces derniers jours, l'Assemblée nationale, le cadastre, le site des permis et le site d'information de Parcoursup ont été attaqués.
+
+13
+00:00:53,437 --> 00:00:59,026
+Jeudi, le parquet de Paris a dit soupçonner un même acteur malveillant derrière ces quatre attaques.
+
+14
+00:00:59,026 --> 00:01:04,963
+Elles sont réunies dans une seule enquête, confiée à la police spécialisée dans la cybercriminalité.
+
+15
+00:01:04,963 --> 00:01:08,366
+Maintenant, la question importante : tes données.
+
+16
+00:01:08,366 --> 00:01:15,492
+Pour le site des permis et des titres d'identité, le ministère de l'Intérieur confirme que des données personnelles ont pu être dérobées.
+
+17
+00:01:15,492 --> 00:01:22,573
+Un pirate affirme avoir récupéré près de cinq millions de demandes de permis, et l'état civil de plus de cinq millions de personnes.
+
+18
+00:01:22,573 --> 00:01:25,396
+Attention : ce sont ses affirmations.
+
+19
+00:01:25,396 --> 00:01:28,076
+Les vérifications sont en cours.
+
+20
+00:01:28,076 --> 00:01:32,560
+Pour Parcoursup, le ministère de l'Enseignement supérieur est plus rassurant.
+
+21
+00:01:32,560 --> 00:01:36,694
+Selon lui, le site touché ne contient aucune donnée de candidat.
+
+22
+00:01:36,694 --> 00:01:41,105
+En revanche, des noms et adresses mail du personnel ont été volés.
+
+23
+00:01:41,105 --> 00:01:45,360
+Le calendrier ne change pas : les vœux commencent bien le 18 janvier.
+
+24
+00:01:45,360 --> 00:01:47,487
+Que répond le gouvernement ?
+
+25
+00:01:47,487 --> 00:01:56,418
+Le Premier ministre, Sébastien Lecornu, parle d'une vague sans précédent, et met en cause les outils d'intelligence artificielle, qui facilitent ces attaques.
+
+26
+00:01:56,418 --> 00:02:00,420
+Il présidera une cellule de crise lundi, en fin de matinée.
+
+27
+00:02:00,420 --> 00:02:05,312
+Il demande aussi de réévaluer la sécurité du vote électronique avant la présidentielle.
+
+28
+00:02:05,312 --> 00:02:08,737
+Ce vote concerne un million et demi d'électeurs.
+
+29
+00:02:08,737 --> 00:02:11,778
+En attendant, quelques réflexes simples.
+
+30
+00:02:11,778 --> 00:02:18,028
+Méfie-toi des messages qui parlent d'impôts, d'amende ou de permis, surtout s'ils demandent de payer vite.
+
+31
+00:02:18,028 --> 00:02:22,285
+Ne clique pas sur le lien : tape toi-même l'adresse du site officiel.
+
+32
+00:02:22,285 --> 00:02:26,623
+Et ne donne jamais ton code de carte bancaire par message ou par téléphone.
+
+33
+00:02:26,623 --> 00:02:33,137
+Ce qu'on ne sait pas encore : combien de personnes sont vraiment touchées, et si tous les sites rouvriront à la date prévue.
+
+34
+00:02:33,137 --> 00:02:36,718
+Ces informations sont à jour au premier janvier au matin.
+
+35
+00:02:36,718 --> 00:02:41,105
+Abonne-toi au Brief du Jour : on suivra la réouverture des sites.
+

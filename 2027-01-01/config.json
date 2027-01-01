@@ -1,0 +1,83 @@
+{
+ "date": "VENDREDI 1ER JANVIER",
+ "portraits": [],
+ "cadrage": {},
+ "swooshs": [
+  8.11,
+  13.3,
+  19.13,
+  29.1,
+  41.73
+ ],
+ "scenes": [
+  [
+   0,
+   8.11,
+   "cadenas",
+   null,
+   [
+    "SITES DE L'ÉTAT",
+    "FERMÉS"
+   ],
+   "Vague de cyberattaques",
+   ""
+  ],
+  [
+   8.11,
+   13.3,
+   "ferme",
+   "1",
+   [
+    "IMPÔTS : SITE",
+    "COUPÉ"
+   ],
+   "Jusqu'au lundi 4 janvier, par précaution",
+   ""
+  ],
+  [
+   13.3,
+   19.13,
+   "permis",
+   "1",
+   [
+    "PERMIS, AMENDES :",
+    "FERMÉS"
+   ],
+   "Et carte d'identité, passeport · Pour 3 jours",
+   ""
+  ],
+  [
+   19.13,
+   29.1,
+   "vague2",
+   "2",
+   [
+    "TEMPÊTE ERIC",
+    "64 DÉPARTEMENTS"
+   ],
+   "Vigilance orange · Jusqu'à 130 km/h",
+   "Photo d'archive"
+  ],
+  [
+   29.1,
+   41.73,
+   "brasier",
+   "3",
+   [
+    "OISE : PLUS DE",
+    "20 BLESSÉS"
+   ],
+   "Explosion d'un feu de joie · 6 blessés graves",
+   ""
+  ],
+  [
+   41.73,
+   99,
+   null,
+   null,
+   [],
+   "",
+   ""
+  ]
+ ]
+}
