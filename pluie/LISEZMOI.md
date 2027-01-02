@@ -12,3 +12,6 @@ Changer de décor et de bruit de pluie à chaque vidéo.
 
 ## Dormeur de lumière « 432 Hz » (cosmos/)
 Corps MakeHuman (CC0 : base.obj, rig et cibles sur GitHub), cerveau fsaverage5 (fourni avec nilearn). `corps.py corps|cerveau|drap L H SPP NOM`, puis `anim.py NOM L H sortie.mp4` (boucle de 30 s), `son.py` (boucle de 16 min accordée à 432 Hz). Concat de 360 boucles pour 3 h. Short vertical : respiration guidée (le cerveau s'éclaire à l'inspiration, cycle de 10 s). Ne jamais promettre de guérison.
+
+## Dormeuse en voiture (voiture/)
+`image.py` (RealVisXL V5.0) -> `scene.png` ; `son.py 1200 voiture.wav GRAINE` (depuis le dossier qui contient reel/) ; `anime.py` (vitre, respiration, éclairs) ; `tout.sh` enchaîne segments, Short et 10 h.
