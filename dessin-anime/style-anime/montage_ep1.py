@@ -7,7 +7,7 @@ I,O=sys.argv[1]+'/',sys.argv[2]+'/';W,H,F=1080,1920,24;J=json.load(open('ep1/tem
 # (début, image, centre x,y, zoom début, zoom fin, secousse)
 P=[(0,'couloir',.5,.45,1.0,1.18,0),(3.25,'couloir',.45,.72,1.9,2.0,14),(4.25,'pieds',.5,.4,1.05,1.2,0),(5.85,'lumiere',.45,.4,1.0,1.12,0),(7.3,'yaourt',.5,.5,1.0,1.45,0),(9.25,'lumiere',.42,.3,1.7,1.95,0),
 (10.1,'porte',.5,.5,1.0,1.12,0),(10.62,'porte',.5,.2,1.7,1.85,0),(11.41,'surpris',.55,.35,1.05,1.15,9),(13.6,'mere1',.5,.5,1.0,1.12,0),(14.75,'innocent',.5,.4,1.0,1.2,0),(16.61,'yeux',.5,.5,1.0,1.03,0),(m[1],'yeux',.55,.5,1.25,1.28,5),(m[2],'yeux',.6,.45,1.55,1.6,9),
-(19.2,'contente',.5,.4,1.0,1.15,0),(22.57,'vide',.5,.45,1.0,1.06,0),(23.07,'vide',.55,.3,1.45,1.7,0),(24.25,'mot',.5,.55,1.0,1.1,0),(25.3,'mot',.55,.78,1.5,1.75,0),(27.71,'cri_n',.5,.45,1.05,1.15,12),(28.2,'DUO',.5,.45,1.05,1.15,14),(29.23,'papa',.45,.45,1.0,1.1,0),(30.05,'papa',.38,.3,1.35,1.7,0)]
+(19.2,'contente',.5,.4,1.0,1.15,0),(22.57,'vide',.5,.45,1.0,1.06,0),(23.07,'vide',.55,.3,1.45,1.7,0),(24.25,'mot',.5,.55,1.0,1.1,0),(25.3,'mot',.55,.78,1.5,1.75,0),(27.71,'cri',.44,.72,1.75,1.9,12),(28.2,'DUO',.5,.45,1.05,1.15,14),(29.23,'papa',.45,.45,1.0,1.1,0),(30.05,'papa',.38,.3,1.35,1.7,0)]
 CO={'nino':(255,92,80),'maman':(255,206,84),'papa':(120,190,255)}
 fo=lru_cache(None)(lambda n,z:ImageFont.truetype(FT+n,z))
 cl=lambda x:min(max(x,0),1);ez=lambda x:1-(1-cl(x))**3
@@ -20,6 +20,8 @@ def img(k):
         q=[(447,785),(832,927),(510,1073),(115,892)];s=[(0,0),(900,0),(900,700),(0,700)];A=[];B=[]
         for (x,y),(u,v) in zip(q,s):A+=[[x,y,1,0,0,0,-u*x,-u*y],[0,0,0,x,y,1,-v*x,-v*y]];B+=[u,v]
         t=t.transform(a.size,Image.PERSPECTIVE,np.linalg.solve(np.array(A,float),np.array(B,float)),Image.BICUBIC);a.paste(t,(0,0),t)
+    if k=='yaourt':
+        q=np.asarray(a).astype(float);g=q.mean(2,keepdims=True);o=np.clip((q[...,:1]-q[...,2:])/160,0,1);c=255*(np.clip(g/255,0,1)**.45)*np.array([1.06,.97,.70]);a=Image.fromarray(np.clip(q*(1-o*.85)+c*o*.85,0,255).astype('uint8'))
     a=a.resize((a.width*2,a.height*2),Image.LANCZOS).filter(ImageFilter.UnsharpMask(2,70,2));return a
 def vue(a,w,h,x,y,z):
     s=max(w/a.width,h/a.height)*z;cw,ch=w/s,h/s;X=min(max(x*a.width-cw/2,0),a.width-cw);Y=min(max(y*a.height-ch/2,0),a.height-ch);return a.transform((w,h),Image.AFFINE,(cw/w,0,X,0,ch/h,Y),Image.BICUBIC)
@@ -40,7 +42,7 @@ def image(n):
     t=n/F;i=max(j for j,p in enumerate(P) if p[0]<=t+.001);a,k,x,y,z0,z1,sec=P[i];b=P[i+1][0] if i+1<len(P) else D;u=cl((t-a)/(b-a));z=z0+(z1-z0)*(u if b-a<2 else u*u*(3-2*u));am=sec*math.exp(-(t-a)*(3 if sec>10 else 1.2));r=random.Random(n);dx,dy=r.uniform(-am,am)/W,r.uniform(-am,am)/H
     if sec:z=max(z,1.05)
     if k=='DUO':
-        im=vue(img('cri_n'),W,H,.5+dx,.3,z);q=vue(img('cri_m'),W,H,.5-dx,.62,z);s=int(W*.9*(1-ez((t-a)/.15)));M=Image.new('L',(W,H));ImageDraw.Draw(M).polygon([(s,0),(W+s,0),(W+s,H*.44),(s,H*.56)],fill=255);im.paste(q,(0,0),M);ImageDraw.Draw(im).line([(s,H*.56),(W+s,H*.44)],fill=(255,255,255),width=14)
+        im=vue(img('cri'),W,H,.44+dx,.55,1.6*z);q=vue(img('cri_m'),W,H,.5-dx,.62,z);s=int(W*.9*(1-ez((t-a)/.15)));M=Image.new('L',(W,H));ImageDraw.Draw(M).polygon([(s,0),(W+s,0),(W+s,H*.44),(s,H*.56)],fill=255);im.paste(q,(0,0),M);ImageDraw.Draw(im).line([(s,H*.56),(W+s,H*.44)],fill=(255,255,255),width=14)
     else:im=vue(img(k),W,H,x+dx,y+dy,z)
     lum=1
     if k=='lumiere' and t<7:lum=.18+.82*ez((t-6.35)/.35)
@@ -48,7 +50,7 @@ def image(n):
     else:lum=1+.02*math.sin(t*9)+.015*math.sin(t*23)
     if abs(lum-1)>.004:im=ImageEnhance.Brightness(im).enhance(lum)
     im.paste((255,236,190) if k not in('couloir','pieds') else (190,215,255),(0,0),poussiere(t).point(lambda v:int(v*.55)))
-    if k=='surpris' or k in('cri_n','DUO'):lignes(im,n)
+    if k=='surpris' or k in('cri','DUO'):lignes(im,n)
     if 3.33<=t<4.25:impact(im,'CRAC !',560,620,330,(255,230,90),(t-3.33)/.12)
     if 10.1<=t<10.62:impact(im,'CLIC',540,1330,230,(255,255,255),(t-10.1)/.1,5)
     for j,s in enumerate(('POSE.','CE.','YAOURT.')):
@@ -64,7 +66,7 @@ def image(n):
                     if f.getlength((Z[-1]+' '+o).strip())>W-170:Z.append(o)
                     else:Z[-1]=(Z[-1]+' '+o).strip()
                 d=ImageDraw.Draw(im)
-                for j,s in enumerate(Z):d.text((W/2,1410+(j-(len(Z)-1)/2)*88),s,font=f,fill=CO[l['q']] if len(l['t'])<12 else (255,255,255),anchor='mm',stroke_width=8,stroke_fill=(12,8,24))
+                for j,s in enumerate(Z):d.text((W/2,(300 if k=='mot' else 1410)+(j-(len(Z)-1)/2)*88),s,font=f,fill=CO[l['q']] if len(l['t'])<12 else (255,255,255),anchor='mm',stroke_width=8,stroke_fill=(12,8,24))
     g=0
     for c in(6.35,10.1,27.71):
         if 0<=t-c<.25:g=max(g,.8*(1-(t-c)/.25))
