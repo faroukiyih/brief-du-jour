@@ -13,7 +13,7 @@ def t(L,out,y=1330):
 t([("Il pleut. Tu es au chaud.",'bold',72,(255,255,255,255)),("Ferme les yeux…",'semi',56,(255,214,150,255))],'t1.png')
 t([("10 heures complètes",'bold',72,(255,255,255,255)),("sur It's Time To Sleep",'semi',56,(255,214,150,255))],'t2.png')
 P
-ffmpeg -v error -y -stream_loop 1 -i seg/V-f1.mp4 -ss 280 -t 24 -i pluie.wav -loop 1 -t 24 -i t1.png -loop 1 -t 24 -i t2.png -filter_complex "[2]fade=in:st=0:d=.1:alpha=1,fade=out:st=6:d=.8:alpha=1[a];[3]fade=in:st=17:d=.8:alpha=1[b];[0][a]overlay[x];[x][b]overlay,trim=0:24,format=yuv420p[v];[1]loudnorm=I=-17:TP=-2,aresample=44100,afade=in:d=.3,afade=out:st=23:d=1[s]" -map '[v]' -map '[s]' -t 24 -r 30 -c:v libx264 -crf 17 -preset medium -c:a aac -b:a 192k -movflags +faststart court.mp4
+ffmpeg -v error -y -stream_loop 1 -i seg/V-f1.mp4 -ss 280 -t 24 -i pluie.wav -loop 1 -t 24 -i t1.png -loop 1 -t 24 -i t2.png -filter_complex "[2]fade=in:st=0:d=0.1:alpha=1,fade=out:st=6:d=0.8:alpha=1[a];[3]fade=in:st=17:d=0.8:alpha=1[b];[0][a]overlay[x];[x][b]overlay,trim=0:24,format=yuv420p[v];[1]loudnorm=I=-17:TP=-2,aresample=44100,afade=in:d=0.3,afade=out:st=23:d=1[s]" -map '[v]' -map '[s]' -t 24 -r 30 -c:v libx264 -crf 17 -preset medium -c:a aac -b:a 192k -movflags +faststart court.mp4
 ffmpeg -v error -y -i pluie.wav -c:a aac -b:a 160k boucle.m4a &
 ffmpeg -v error -y -stream_loop 29 -i pluie.wav -t 36000 -af afade=in:d=4,afade=out:st=35985:d=15 -c:a aac -b:a 160k son10h.m4a; wait
 ffmpeg -v error -y -f concat -safe 0 -i liste.txt -i son10h.m4a -map 0:v -map 1:a -c copy -t 36000 -movflags +faststart long.mp4; rm -f son10h.m4a boucle.m4a; echo FINI; ls -la
