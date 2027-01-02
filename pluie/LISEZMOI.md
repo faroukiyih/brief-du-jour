@@ -9,3 +9,6 @@
 7. Envoi : Zapier, requête POST `upload/youtube/v3/videos?uploadType=resumable` sur la connexion de la chaîne sommeil, qui renvoie un lien ; puis `envoi.py FICHIER LIEN sortie.json`. Ne jamais publier ce lien. La miniature passe de la même façon par `thumbnails/set`. `publishAt` + privé = sortie programmée.
 
 Changer de décor et de bruit de pluie à chaque vidéo.
+
+## Dormeur de lumière « 432 Hz » (cosmos/)
+Corps MakeHuman (CC0 : base.obj, rig et cibles sur GitHub), cerveau fsaverage5 (fourni avec nilearn). `corps.py corps|cerveau|drap L H SPP NOM`, puis `anim.py NOM L H sortie.mp4` (boucle de 30 s), `son.py` (boucle de 16 min accordée à 432 Hz). Concat de 360 boucles pour 3 h. Short vertical : respiration guidée (le cerveau s'éclaire à l'inspiration, cycle de 10 s). Ne jamais promettre de guérison.
