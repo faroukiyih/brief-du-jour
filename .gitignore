@@ -9,3 +9,5 @@ dessin-anime/*/apercu.jpg
 destins-de-cracks/*/p[0-9].wav
 destins-de-cracks/*/voix.wav
 destins-de-cracks/vardy/audio.wav
+destins-de-cracks/vardy-long/**/*.wav
+destins-de-cracks/vardy-long/__pycache__/
